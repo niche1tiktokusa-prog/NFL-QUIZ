@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Find the Real Player</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>FIND THE REAL PLAYER</h1>
+    <p>Pick the real player before time runs out.</p>
+
+    <div class="stats">
+      <span id="round">Round 1 / 2</span>
+      <span id="timer">15</span>
+      <span id="score">Score 0 / 2</span>
+    </div>
+
+    <div id="grid" class="grid"></div>
+    <p id="message"></p>
+
+    <section id="locker" hidden>
+      <p>Wrong! Continue through the locker?</p>
+      <small>Test version: CPA locker isn’t connected yet.</small>
+      <button id="continue">Continue (test)</button>
+    </section>
+
+    <section id="finish" hidden>
+      <h2>Game over</h2>
+      <p id="result"></p>
+      <button id="replay">Play again</button>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
