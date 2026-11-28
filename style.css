@@ -82,3 +82,17 @@ button {
 small { display: block; margin: 10px; color: #aebed0; }
 
 [hidden] { display: none !important; }
+
+
+
+
+#locker {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  width: calc(100% - 32px);
+  max-width: 360px;
+  margin: 0;
+}
